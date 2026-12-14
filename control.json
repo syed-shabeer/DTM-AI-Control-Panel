@@ -2,6 +2,7 @@
   "app_enabled": true,
   "maintenance_enabled": false,
   "maintenance_message": "Engineering analysis is currently unavailable. Please try again later.",
-  "rules_enabled": false
+  "rules_enabled": true
+
 
 }
