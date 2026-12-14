@@ -1,6 +1,6 @@
 {
-  "app_enabled": true,
-  "maintenance_enabled": true,
-  "maintenance_message": "DTM App is under maintenance. Please try again later.",
+  "app_enabled": false,
+  "maintenance_enabled": false,
+  "maintenance_message": "The application is currently under maintenance.",
   "rules_enabled": true
 }
