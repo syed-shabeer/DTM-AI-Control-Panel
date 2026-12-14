@@ -1,0 +1,6 @@
+{
+  "app_enabled": true,
+  "maintenance_enabled": false,
+  "maintenance_message": "The application is currently under maintenance.",
+  "rules_enabled": true
+}
